@@ -6,7 +6,7 @@ export const SITE_CONFIG: SiteConfig = {
   description:
     "Software Development Student based in Paka, Terengganu. I specialize in UI design, web and mobile application development and maintenance.",
   lang: "en",
-  siteLogo: "/alejandro-small.jpg",
+  siteLogo: "/bio/alejandro-small.jpg",
   navLinks: [
     { text: "Experience", href: "#experience" },
     { text: "Education", href: "#education" },
@@ -20,7 +20,7 @@ export const SITE_CONFIG: SiteConfig = {
     { text: "Github", href: "https://github.com/hifzh4n" },
     { text: "LinkedIn", href: "https://www.linkedin.com/in/tauhusoya" },
   ],
-  socialImage: "/zen-og.png",
+  socialImage: "/bio/zen-og.png",
   canonicalURL: "https://astro-zen.vercel.app",
 };
 
@@ -81,21 +81,21 @@ export const SITE_CONTENT: SiteContent = {
       summary: "A versatile tool to convert images to other formats.",
       linkPreview: "https://hifzh4n.github.io/document-converter",
       linkSource: "https://github.com/hifzh4n/document-converter",
-      image: "/document-converter.jpg",
+      image: "/bio/document-converter.jpg",
     },
     {
       name: "Wedding Moment Capture",
       summary: "A platform to capture wedding moments and allow guests to upload photos from their perspective.",
       linkPreview: "https://hifzh4n.github.io/wedding",
       linkSource: "https://github.com/hifzh4n/wedding",
-      image: "/wedding-capture.jpg",
+      image: "/bio/wedding-capture.jpg",
     },
     {
       name: "Currency Converter",
       summary: "A web application for real-time currency conversion.",
       linkPreview: "https://hifzh4n.github.io/currency-converter",
       linkSource: "https://github.com/hifzh4n/currency-converter",
-      image: "/currency-converter.jpg",
+      image: "/bio/currency-converter.jpg",
     },
   ],
   about: {
@@ -104,7 +104,7 @@ export const SITE_CONTENT: SiteContent = {
 
       Over the years, I’ve honed my skills in building robust, user-friendly applications that not only meet the needs of users but also push the boundaries of what’s possible. My projects range from innovative mobile applications to responsive web designs, all with a focus on performance, security, and scalability.
     `,
-    image: "/alejandro-big.jpg",
+    image: "/bio/alejandro-big.jpg",
   },
 };
 
