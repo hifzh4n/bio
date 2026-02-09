@@ -12,7 +12,15 @@ export interface SiteContent {
   hero: HeroProps;
   experience: ExperienceProps[];
   projects: ProjectProps[];
+  education: EducationProps[];
   about: AboutProps;
+}
+
+export interface EducationProps {
+  school: string;
+  course: string;
+  startDate: string;
+  endDate: string;
 }
 
 export interface HeroProps {
